@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Очередь печати — PrintDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="../assets/tailwind.config.js"></script>
+  <script src="../assets/app.js" defer></script>
+</head>
+<body class="min-h-screen bg-canvas font-sans text-ink antialiased">
+
+  <!-- Боковое меню сотрудника -->
+  <aside class="bg-sidebar text-white lg:fixed lg:inset-y-0 lg:left-0 lg:w-[220px] lg:overflow-y-auto">
+    <div class="flex h-14 items-center justify-between px-4 lg:h-auto lg:pb-2 lg:pt-4">
+      <a href="queue.html" class="text-xl font-bold">PrintDesk</a>
+      <button type="button" data-menu-toggle aria-controls="admin-nav" aria-expanded="false" aria-label="Меню"
+              class="grid size-10 place-items-center rounded-lg text-gray-300 transition hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 lg:hidden">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+    <nav id="admin-nav" aria-label="Разделы" class="hidden flex-col gap-2 px-4 pb-4 data-[open]:flex lg:flex">
+      <a href="queue.html" aria-current="page" class="flex h-11 items-center rounded-lg bg-sidebar-active px-3 text-[15px] font-medium text-white">
+        Очередь печати
+      </a>
+      <a href="orders.html" class="flex h-11 items-center rounded-lg px-3 text-[15px] text-gray-300 transition hover:bg-white/5 hover:text-white">
+        Все заявки
+      </a>
+      <a href="materials.html" class="flex h-11 items-center rounded-lg px-3 text-[15px] text-gray-300 transition hover:bg-white/5 hover:text-white">
+        Склад материалов
+      </a>
+      <a href="printers.html" class="flex h-11 items-center rounded-lg px-3 text-[15px] text-gray-300 transition hover:bg-white/5 hover:text-white">
+        Принтеры
+      </a>
+    </nav>
+  </aside>
+
+  <main class="px-4 py-6 sm:px-8 sm:py-8 lg:ml-[220px]">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h1 class="text-[28px] font-bold leading-tight">Очередь печати</h1>
+      <a href="new-order.html"
+         class="inline-flex h-[46px] items-center justify-center rounded-lg bg-primary px-5 text-[15px] font-semibold text-white transition hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30">
+        Добавить заявку
+      </a>
+    </div>
+
+    <div class="mt-6 overflow-x-auto rounded-xl bg-white">
+      <table class="w-full min-w-[960px] table-fixed text-left text-[15px]">
+        <thead class="text-[13px] text-gray-600">
+          <tr class="border-b border-line">
+            <th scope="col" class="w-[100px] px-4 py-3.5 font-medium">№</th>
+            <th scope="col" class="w-[150px] px-4 py-3.5 font-medium">Клиент</th>
+            <th scope="col" class="w-[170px] px-4 py-3.5 font-medium">Модель</th>
+            <th scope="col" class="w-[150px] px-4 py-3.5 font-medium">Материал</th>
+            <th scope="col" class="w-[120px] px-4 py-3.5 font-medium">Принтер</th>
+            <th scope="col" class="w-[140px] px-4 py-3.5 font-medium">Статус</th>
+            <th scope="col" class="px-4 py-3.5 font-medium">Сумма</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-line">
+          <tr class="transition hover:bg-canvas/60">
+            <td class="px-4 py-3.5">№ 1042</td>
+            <td class="px-4 py-3.5">Анна К.</td>
+            <td class="px-4 py-3.5">корпус.stl</td>
+            <td class="px-4 py-3.5">PLA белый</td>
+            <td class="px-4 py-3.5">Принтер 1</td>
+            <td class="px-4 py-3.5"><span class="inline-flex h-[26px] items-center rounded-full bg-amber-100 px-2.5 text-[13px] font-medium text-amber-900">Печатается</span></td>
+            <td class="px-4 py-3.5">[сумма] ₽</td>
+          </tr>
+          <tr class="transition hover:bg-canvas/60">
+            <td class="px-4 py-3.5">№ 1043</td>
+            <td class="px-4 py-3.5">Иван П.</td>
+            <td class="px-4 py-3.5">шестерня.3mf</td>
+            <td class="px-4 py-3.5">PETG чёрный</td>
+            <td class="px-4 py-3.5">Принтер 2</td>
+            <td class="px-4 py-3.5"><span class="inline-flex h-[26px] items-center rounded-full bg-blue-100 px-2.5 text-[13px] font-medium text-blue-900">В очереди</span></td>
+            <td class="px-4 py-3.5">[сумма] ₽</td>
+          </tr>
+          <tr class="transition hover:bg-canvas/60">
+            <td class="px-4 py-3.5">№ 1044</td>
+            <td class="px-4 py-3.5">Ольга С.</td>
+            <td class="px-4 py-3.5">ваза.obj</td>
+            <td class="px-4 py-3.5">PLA серый</td>
+            <td class="px-4 py-3.5"><span aria-label="Не назначен">—</span></td>
+            <td class="px-4 py-3.5"><span class="inline-flex h-[26px] items-center rounded-full bg-gray-200 px-2.5 text-[13px] font-medium text-gray-800">Новая</span></td>
+            <td class="px-4 py-3.5">[сумма] ₽</td>
+          </tr>
+          <tr class="transition hover:bg-canvas/60">
+            <td class="px-4 py-3.5">№ 1041</td>
+            <td class="px-4 py-3.5">Максим Д.</td>
+            <td class="px-4 py-3.5">крепёж.stl</td>
+            <td class="px-4 py-3.5">ABS серый</td>
+            <td class="px-4 py-3.5">Принтер 1</td>
+            <td class="px-4 py-3.5"><span class="inline-flex h-[26px] items-center rounded-full bg-emerald-100 px-2.5 text-[13px] font-medium text-emerald-900">Готово</span></td>
+            <td class="px-4 py-3.5">[сумма] ₽</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+</body>
+</html>

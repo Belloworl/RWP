@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Все заявки — PrintDesk</title>
+</head>
+<body>
+<div>
+<aside>
+<a href="staff-queue.html">PrintDesk</a>
+<nav aria-label="Меню сотрудника"><ul><li><a href="staff-queue.html">Очередь печати</a></li><li><a href="staff-orders.html" aria-current="page">Все заявки</a></li><li><a href="staff-stock.html">Склад материалов</a></li><li><a href="staff-printers.html">Принтеры</a></li></ul></nav>
+</aside>
+<main>
+<div><h1>Все заявки</h1><a href="staff-add-order.html">Добавить заявку</a></div><form role="search" action="staff-orders.html"><div><label for="q">Поиск</label><input type="search" id="q" name="q" placeholder="№ заказа или клиент" ></div><div><label for="status">Статус</label><select id="status" name="status"><option>Все</option><option>Новая</option><option>В очереди</option><option>Печатается</option><option>Готово</option></select></div><div><label for="mat">Материал</label><select id="mat" name="mat"><option>Все</option><option>PLA</option><option>PETG</option><option>ABS</option></select></div><button type="submit">Найти</button></form><div><table><caption>Все заявки</caption><thead><tr><th scope="col">№</th><th scope="col">Клиент</th><th scope="col">Модель</th><th scope="col">Материал</th><th scope="col">Статус</th><th scope="col">Дата</th><th scope="col">Сумма</th></tr></thead><tbody><tr><td>№ 1051</td><td>Анна К.</td><td>шестерня.3mf</td><td>PETG чёрный</td><td><span>В очереди</span></td><td>[дата]</td><td>[сумма] ₽</td></tr><tr><td>№ 1044</td><td>Ольга С.</td><td>ваза.obj</td><td>PLA серый</td><td><span>Новая</span></td><td>[дата]</td><td>[сумма] ₽</td></tr><tr><td>№ 1043</td><td>Иван П.</td><td>шестерня.3mf</td><td>PETG чёрный</td><td><span>В очереди</span></td><td>[дата]</td><td>[сумма] ₽</td></tr><tr><td>№ 1042</td><td>Анна К.</td><td>корпус.stl</td><td>PLA белый</td><td><span>Печатается</span></td><td>[дата]</td><td>[сумма] ₽</td></tr><tr><td>№ 1041</td><td>Максим Д.</td><td>крепёж.stl</td><td>ABS серый</td><td><span>Готово</span></td><td>[дата]</td><td>[сумма] ₽</td></tr><tr><td>№ 1038</td><td>Анна К.</td><td>крепёж.stl</td><td>ABS серый</td><td><span>Готово</span></td><td>[дата]</td><td>[сумма] ₽</td></tr></tbody></table></div>
+</main>
+</div>
+</body>
+</html>

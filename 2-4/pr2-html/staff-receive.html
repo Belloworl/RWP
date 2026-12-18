@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Приём поставки — PrintDesk</title>
+</head>
+<body>
+<div>
+<aside>
+<a href="staff-queue.html">PrintDesk</a>
+<nav aria-label="Меню сотрудника"><ul><li><a href="staff-queue.html">Очередь печати</a></li><li><a href="staff-orders.html">Все заявки</a></li><li><a href="staff-stock.html" aria-current="page">Склад материалов</a></li><li><a href="staff-printers.html">Принтеры</a></li></ul></nav>
+</aside>
+<main>
+<div><h1>Приём поставки</h1></div><form action="staff-stock.html"><fieldset><legend>Данные поставки</legend><div><div><label for="material">Материал</label><select id="material" name="material"><option>PLA</option><option>PETG</option><option>ABS</option></select></div><div><label for="color">Цвет</label><select id="color" name="color"><option>Белый</option><option>Чёрный</option><option>Серый</option></select></div></div><div><div><label for="supplier">Поставщик</label><input type="text" id="supplier" name="supplier" placeholder="Название поставщика" required></div><div><label for="date">Дата поставки</label><input type="date" id="date" name="date" ></div></div><div><div><label for="spools">Количество катушек</label><input type="number" id="spools" name="spools" min="1" value="1"></div><div><label for="weight">Вес катушки, г</label><input type="number" id="weight" name="weight" min="1" value="1000"></div><div><label for="price">Цена за катушку, ₽</label><input type="number" id="price" name="price" min="0"></div></div><div><label for="comment">Комментарий</label><textarea id="comment" name="comment" rows="3" placeholder="Номер накладной"></textarea></div></fieldset><aside><h2>Итог поставки</h2><dl><dt>Материал</dt><dd>PLA белый</dd><dt>Катушек</dt><dd>[шт]</dd><dt>Прибавится на склад</dt><dd>[г]</dd><dt>Сумма</dt><dd>[сумма] ₽</dd></dl><button type="submit">Принять на склад</button><a href="staff-stock.html">Отмена</a></aside></form>
+</main>
+</div>
+</body>
+</html>

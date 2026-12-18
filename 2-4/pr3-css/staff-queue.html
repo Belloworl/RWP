@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Очередь печати — PrintDesk</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<a class="brand" href="staff-queue.html">PrintDesk</a>
+<nav aria-label="Меню сотрудника"><ul><li><a href="staff-queue.html" aria-current="page">Очередь печати</a></li><li><a href="staff-orders.html">Все заявки</a></li><li><a href="staff-stock.html">Склад материалов</a></li><li><a href="staff-printers.html">Принтеры</a></li></ul></nav>
+</aside>
+<main class="content">
+<div class="page-head"><h1>Очередь печати</h1><a class="btn btn-primary" href="staff-add-order.html">Добавить заявку</a></div><div class="table-wrap"><table><caption>Очередь печати</caption><thead><tr><th scope="col">№</th><th scope="col">Клиент</th><th scope="col">Модель</th><th scope="col">Материал</th><th scope="col">Принтер</th><th scope="col">Статус</th><th scope="col">Сумма</th></tr></thead><tbody><tr><td>№ 1042</td><td>Анна К.</td><td>корпус.stl</td><td>PLA белый</td><td>Принтер 1</td><td><span class="badge badge-print">Печатается</span></td><td>[сумма] ₽</td></tr><tr><td>№ 1043</td><td>Иван П.</td><td>шестерня.3mf</td><td>PETG чёрный</td><td>Принтер 2</td><td><span class="badge badge-queue">В очереди</span></td><td>[сумма] ₽</td></tr><tr><td>№ 1044</td><td>Ольга С.</td><td>ваза.obj</td><td>PLA серый</td><td>—</td><td><span class="badge badge-new">Новая</span></td><td>[сумма] ₽</td></tr><tr><td>№ 1041</td><td>Максим Д.</td><td>крепёж.stl</td><td>ABS серый</td><td>Принтер 1</td><td><span class="badge badge-done">Готово</span></td><td>[сумма] ₽</td></tr></tbody></table></div>
+</main>
+</div>
+</body>
+</html>
