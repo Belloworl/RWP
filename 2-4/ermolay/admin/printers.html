@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Принтеры — PrintDesk</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=block" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="../assets/tailwind.config.js"></script>
+  <script src="../assets/app.js" defer></script>
+</head>
+<body class="min-h-screen bg-canvas font-sans text-ink antialiased">
+
+  <!-- Боковое меню сотрудника -->
+  <aside class="bg-sidebar text-white lg:fixed lg:inset-y-0 lg:left-0 lg:w-[220px] lg:overflow-y-auto">
+    <div class="flex h-14 items-center justify-between px-4 lg:h-auto lg:pb-2 lg:pt-4">
+      <a href="queue.html" class="text-xl font-bold">PrintDesk</a>
+      <button type="button" data-menu-toggle aria-controls="admin-nav" aria-expanded="false" aria-label="Меню"
+              class="grid size-10 place-items-center rounded-lg text-gray-300 transition hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40 lg:hidden">
+        <span class="material-symbols-outlined text-[24px]" aria-hidden="true">menu</span>
+      </button>
+    </div>
+    <nav id="admin-nav" aria-label="Разделы" class="hidden flex-col gap-2 px-4 pb-4 data-[open]:flex lg:flex">
+      <a href="queue.html" class="flex h-11 items-center rounded-lg px-3 text-[15px] text-gray-300 transition hover:bg-white/5 hover:text-white">
+        Очередь печати
+      </a>
+      <a href="orders.html" class="flex h-11 items-center rounded-lg px-3 text-[15px] text-gray-300 transition hover:bg-white/5 hover:text-white">
+        Все заявки
+      </a>
+      <a href="materials.html" class="flex h-11 items-center rounded-lg px-3 text-[15px] text-gray-300 transition hover:bg-white/5 hover:text-white">
+        Склад материалов
+      </a>
+      <a href="printers.html" aria-current="page" class="flex h-11 items-center rounded-lg bg-sidebar-active px-3 text-[15px] font-medium text-white">
+        Принтеры
+      </a>
+    </nav>
+  </aside>
+
+  <main class="px-4 py-6 sm:px-8 sm:py-8 lg:ml-[220px]">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <h1 class="text-[28px] font-bold leading-tight">Принтеры</h1>
+      <button type="button"
+              class="inline-flex h-[46px] items-center justify-center rounded-lg bg-primary px-5 text-[15px] font-semibold text-white transition hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-primary/30">
+        Добавить принтер
+      </button>
+    </div>
+
+    <div class="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+      <article class="rounded-xl bg-white p-6">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="text-[17px] font-medium">Принтер 1</h2>
+          <span class="inline-flex h-[26px] items-center rounded-full bg-amber-100 px-2.5 text-[13px] font-medium text-amber-900">Печатается</span>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">Модель: [модель]</p>
+        <p class="mt-2.5 text-sm text-gray-600">Задание: корпус.stl · № 1042</p>
+        <div class="mt-3 h-2 w-full max-w-[240px] overflow-hidden rounded-full bg-gray-200" role="progressbar" aria-label="Прогресс печати" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60">
+          <div class="h-full w-[60%] rounded-full bg-primary"></div>
+        </div>
+      </article>
+
+      <article class="rounded-xl bg-white p-6">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="text-[17px] font-medium">Принтер 2</h2>
+          <span class="inline-flex h-[26px] items-center rounded-full bg-emerald-100 px-2.5 text-[13px] font-medium text-emerald-900">Свободен</span>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">Модель: [модель]</p>
+        <p class="mt-2.5 text-sm text-gray-600">Задание: Задания нет</p>
+        <div class="mt-3 h-2 w-full max-w-[240px] overflow-hidden rounded-full bg-gray-200" role="progressbar" aria-label="Прогресс печати" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+      </article>
+
+      <article class="rounded-xl bg-white p-6">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="text-[17px] font-medium">Принтер 3</h2>
+          <span class="inline-flex h-[26px] items-center rounded-full bg-gray-200 px-2.5 text-[13px] font-medium text-gray-800">Обслуживание</span>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">Модель: [модель]</p>
+        <p class="mt-2.5 text-sm text-gray-600">Задание: Недоступен</p>
+        <div class="mt-3 h-2 w-full max-w-[240px] overflow-hidden rounded-full bg-gray-200" role="progressbar" aria-label="Прогресс печати" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
