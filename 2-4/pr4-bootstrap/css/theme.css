@@ -1,8 +1,0 @@
-/* Тема PrintDesk поверх Bootstrap 5: меняем только переменные, остальное делает фреймворк */
-:root{--bs-primary:#0B6E99;--bs-primary-rgb:11,110,153;--bs-link-color:#0B6E99;--bs-link-hover-color:#084E6E;--bs-body-bg:#F4F6F8;--bs-body-color:#14181F;--bs-body-font-family:"Manrope",system-ui,"Segoe UI",Arial,sans-serif;--bs-border-radius:.5rem}
-.btn-primary{--bs-btn-bg:#0B6E99;--bs-btn-border-color:#0B6E99;--bs-btn-hover-bg:#084E6E;--bs-btn-hover-border-color:#084E6E;--bs-btn-active-bg:#084E6E}
-.btn-outline-primary{--bs-btn-color:#0B6E99;--bs-btn-border-color:#0B6E99;--bs-btn-hover-bg:#0B6E99}
-.brand{font-weight:800;color:#0B6E99}
-.sidebar{background:#14181F;min-height:100vh}
-.sidebar .nav-link{color:#D1D5DB}.sidebar .nav-link.active{background:#084E6E;color:#fff;font-weight:600}
-.badge-new{background:#E5E7EB;color:#1F2937}.badge-queue{background:#DBEAFE;color:#1E3A8A}.badge-print{background:#FEF3C7;color:#78350F}.badge-done{background:#D1FAE5;color:#064E3B}
